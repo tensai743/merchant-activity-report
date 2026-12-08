@@ -1,0 +1,21 @@
+{
+  "transactions_read": 42,
+  "transactions_kept": 36,
+  "transactions_repeated_exact": 1,
+  "transactions_superseded_by_correction": 1,
+  "transactions_set_aside_invalid": 4,
+  "set_aside_by_reason": {
+    "SUPERSEDED_BY_LATER_VERSION": 1,
+    "DUPLICATE_EXACT_REPEAT": 1,
+    "INVALID_AMOUNT": 1,
+    "MISSING_MERCHANT_ID": 1,
+    "UNKNOWN_TYPE": 1,
+    "UNKNOWN_MERCHANT": 1
+  },
+  "pending_rows_kept": 1,
+  "merchants_read": 8,
+  "merchant_risk_rows_read": 9,
+  "screening_rows_read": 10,
+  "screening_rows_superseded_by_newer_check": 1,
+  "screening_rows_set_aside_unknown_merchant": 1
+}
